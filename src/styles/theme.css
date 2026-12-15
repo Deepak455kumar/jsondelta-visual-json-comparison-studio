@@ -1,0 +1,180 @@
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+
+  /* Surfaces */
+  --bg-canvas: #faf6ef;
+  --bg-canvas-gradient: radial-gradient(
+      circle at 12% 18%,
+      rgba(248, 168, 78, 0.14) 0%,
+      rgba(248, 168, 78, 0) 46%
+    ),
+    radial-gradient(
+      circle at 88% 84%,
+      rgba(243, 134, 36, 0.12) 0%,
+      rgba(243, 134, 36, 0) 48%
+    ),
+    linear-gradient(180deg, #fcf9f4 0%, #f7f1e7 100%);
+  --wave-fill-primary: rgba(244, 146, 46, 0.18);
+  --wave-fill-secondary: rgba(247, 175, 92, 0.14);
+
+  --surface-nav: rgba(255, 252, 247, 0.84);
+  --surface-card: rgba(255, 253, 249, 0.86);
+  --surface-card-strong: rgba(255, 254, 251, 0.95);
+  --surface-inset: #f6f3ee;
+  --surface-gutter: #ede8e0;
+  --surface-control: rgba(255, 255, 255, 0.9);
+  --surface-control-hover: #fff7ed;
+  --surface-row: rgba(255, 255, 255, 0.72);
+  --surface-row-hover: rgba(255, 248, 238, 0.95);
+  --surface-table-header: rgba(243, 238, 230, 0.78);
+  --surface-modal-backdrop: rgba(24, 28, 38, 0.45);
+
+  /* Borders & Shadows */
+  --border-subtle: rgba(214, 203, 188, 0.78);
+  --border-strong: rgba(191, 177, 159, 0.92);
+  --border-editor: #dfd8cd;
+  --shadow-card: 0 10px 28px rgba(46, 34, 18, 0.06), 0 2px 6px rgba(46, 34, 18, 0.03);
+  --shadow-control: 0 2px 5px rgba(36, 28, 18, 0.05);
+  --shadow-cta: 0 8px 20px rgba(230, 114, 17, 0.26);
+
+  /* Typography */
+  --text-primary: #1d2432;
+  --text-secondary: #4c5668;
+  --text-muted: #6e7787;
+  --text-gutter: #837c72;
+
+  /* Saffron Identity */
+  --accent-saffron: #e67312;
+  --accent-saffron-strong: #cc5f06;
+  --accent-saffron-gradient: linear-gradient(180deg, #f79424 0%, #e67312 100%);
+  --accent-saffron-gradient-hover: linear-gradient(180deg, #f99f38 0%, #dc6a0b 100%);
+  --accent-saffron-soft: rgba(230, 115, 18, 0.12);
+  --focus-ring: #e67312;
+
+  /* Path & Code Tokens */
+  --path-text: #165482;
+  --tok-key: #165482;
+  --tok-string: #a61e4d;
+  --tok-number: #c0560a;
+  --tok-boolean: #c0560a;
+  --tok-null: #6d28d9;
+  --tok-punctuation: #334155;
+  --tok-invalid: #dc2626;
+  --editor-selection: rgba(245, 136, 31, 0.24);
+
+  /* Status Colors (Accessible Contrast) */
+  --status-added-bg: rgba(231, 248, 236, 0.92);
+  --status-added-border: rgba(154, 222, 173, 0.9);
+  --status-added-pill: #d4f3dc;
+  --status-added-text: #146c34;
+  --status-added-bar: #22c55e;
+
+  --status-removed-bg: rgba(253, 236, 238, 0.92);
+  --status-removed-border: rgba(241, 179, 185, 0.9);
+  --status-removed-pill: #fad7da;
+  --status-removed-text: #b41c27;
+  --status-removed-bar: #ef4444;
+
+  --status-changed-bg: rgba(254, 244, 228, 0.94);
+  --status-changed-border: rgba(242, 204, 146, 0.9);
+  --status-changed-pill: #fbe5be;
+  --status-changed-text: #9a4a06;
+  --status-changed-bar: #f59e0b;
+
+  --status-unchanged-bg: rgba(237, 244, 253, 0.94);
+  --status-unchanged-border: rgba(180, 206, 243, 0.9);
+  --status-unchanged-pill: #d8e7fc;
+  --status-unchanged-text: #1d4ed8;
+  --status-unchanged-bar: #3b82f6;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --bg-canvas: #0e1420;
+  --bg-canvas-gradient: radial-gradient(
+      circle at 10% 16%,
+      rgba(244, 140, 37, 0.14) 0%,
+      rgba(244, 140, 37, 0) 42%
+    ),
+    radial-gradient(
+      circle at 88% 85%,
+      rgba(232, 121, 23, 0.12) 0%,
+      rgba(232, 121, 23, 0) 45%
+    ),
+    linear-gradient(180deg, #0f1623 0%, #111927 55%, #0d131e 100%);
+  --wave-fill-primary: rgba(242, 138, 34, 0.2);
+  --wave-fill-secondary: rgba(56, 148, 166, 0.1);
+
+  --surface-nav: rgba(18, 25, 38, 0.86);
+  --surface-card: rgba(24, 33, 49, 0.82);
+  --surface-card-strong: rgba(26, 36, 54, 0.96);
+  --surface-inset: #121824;
+  --surface-gutter: #0e141f;
+  --surface-control: rgba(33, 44, 64, 0.88);
+  --surface-control-hover: rgba(45, 59, 84, 0.95);
+  --surface-row: rgba(20, 28, 42, 0.76);
+  --surface-row-hover: rgba(29, 40, 59, 0.94);
+  --surface-table-header: rgba(16, 23, 35, 0.86);
+  --surface-modal-backdrop: rgba(4, 7, 14, 0.72);
+
+  /* Borders & Shadows */
+  --border-subtle: rgba(65, 81, 109, 0.52);
+  --border-strong: rgba(88, 108, 142, 0.68);
+  --border-editor: rgba(58, 73, 100, 0.65);
+  --shadow-card: 0 14px 32px rgba(3, 7, 15, 0.44), 0 2px 8px rgba(3, 7, 15, 0.25);
+  --shadow-control: 0 2px 6px rgba(3, 7, 15, 0.32);
+  --shadow-cta: 0 8px 22px rgba(235, 120, 21, 0.3);
+
+  /* Typography */
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-gutter: #64748b;
+
+  /* Saffron Identity + Muted Teal Accent */
+  --accent-saffron: #f69224;
+  --accent-saffron-strong: #fbab4c;
+  --accent-saffron-gradient: linear-gradient(180deg, #f79526 0%, #e47111 100%);
+  --accent-saffron-gradient-hover: linear-gradient(180deg, #faa33e 0%, #ec7b1a 100%);
+  --accent-saffron-soft: rgba(246, 146, 36, 0.16);
+  --focus-ring: #f79526;
+
+  /* Path & Code Tokens */
+  --path-text: #5ecAD8;
+  --tok-key: #5ecad8;
+  --tok-string: #76de8a;
+  --tok-number: #f69d3d;
+  --tok-boolean: #f69d3d;
+  --tok-null: #c084fc;
+  --tok-punctuation: #cbd5e1;
+  --tok-invalid: #f87171;
+  --editor-selection: rgba(246, 146, 36, 0.28);
+
+  /* Status Colors (Controlled Dark Contrast) */
+  --status-added-bg: rgba(20, 45, 43, 0.8);
+  --status-added-border: rgba(45, 122, 92, 0.56);
+  --status-added-pill: rgba(22, 163, 74, 0.24);
+  --status-added-text: #5eead4;
+  --status-added-bar: #22c55e;
+
+  --status-removed-bg: rgba(49, 28, 41, 0.8);
+  --status-removed-border: rgba(162, 58, 79, 0.56);
+  --status-removed-pill: rgba(220, 38, 38, 0.25);
+  --status-removed-text: #fda4af;
+  --status-removed-bar: #ef4444;
+
+  --status-changed-bg: rgba(47, 39, 31, 0.82);
+  --status-changed-border: rgba(176, 122, 42, 0.56);
+  --status-changed-pill: rgba(234, 179, 8, 0.22);
+  --status-changed-text: #fcd34d;
+  --status-changed-bar: #f59e0b;
+
+  --status-unchanged-bg: rgba(24, 38, 61, 0.82);
+  --status-unchanged-border: rgba(68, 114, 182, 0.56);
+  --status-unchanged-pill: rgba(59, 130, 246, 0.24);
+  --status-unchanged-text: #93c5fd;
+  --status-unchanged-bar: #3b82f6;
+}
